@@ -1,0 +1,10 @@
+{
+  "id": "prueba",
+  "nombre": "Broadcast Appliance Prueba",
+  "identificador": "io.github.broadcast-appliance.prueba",
+  "paquete": "BroadcastAppliance-Prueba",
+  "repositorio": "broadcast-appliance/prueba",
+  "interfaz": "interfaz/Prueba.qml",
+  "excluir": ["agentes", "asamblea", "atencion", "pruebas", "totems"],
+  "plantillas": ["clase-hibrida", "webinar"]
+}

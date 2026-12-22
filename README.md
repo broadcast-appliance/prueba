@@ -1,0 +1,18 @@
+# Broadcast Appliance Prueba
+
+Una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance). Acá está solo
+lo que la hace distinta; el motor y las funciones son los del repositorio base.
+
+| Archivo | Qué es |
+|---|---|
+| `version.json` | el nombre, qué módulos no trae y qué plantillas ofrece |
+| `interfaz/` | la ventana propia (QML) |
+| `BASE` | con qué versión de la base se compila |
+| `.github/workflows/compilar.yml` | compila, prueba y publica |
+
+Por ahora compila con la rama `claude/project-thread-hcah7k` de la base; cuando se una a `master`,
+`BASE` y el `uses:` de `compilar.yml` pasan a `master`.
+
+Una función nueva se hace en la base, no acá: así le llega a todas las versiones.
+
+Software libre, GPL-3.0, como la base.
